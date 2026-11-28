@@ -12,7 +12,9 @@ Callus collects nothing about you.
   folder inside Callus's own data folder. SQL, TypeScript and Python checks run inside Callus and touch no files.
 - A Pro licence key, if you buy one, is typed into the app once and stored in your own database. Callus checks it on
   your computer by its signature and never sends it anywhere. Buying a key happens on the seller's page (payment,
-  VAT and refunds are handled there, not by Callus), and that page has its own privacy terms.
+  VAT and refunds are handled there, not by Callus), and that page has its own privacy terms. To get your Callus key,
+  you paste the store's key on getcallus.pages.dev/key: the site sends it to the store only to check it, makes your
+  key from the order (your email and order) and keeps nothing.
 - Backups are files you save yourself, and automatic backups go to a folder on your own computer.
 
 Uninstalling Callus does not delete your data. Delete the folder above to remove it.
